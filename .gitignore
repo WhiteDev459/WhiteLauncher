@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+installer_out/
+*.spec
+launcher_data/
+*.log
+.env
